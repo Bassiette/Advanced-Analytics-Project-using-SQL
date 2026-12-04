@@ -207,12 +207,6 @@ ORDER BY age_group, customers DESC;
 
 ---
 I'm Searching for work, If you have any oppurtinities for me please message me or mention me in my Social media links 
-
-## 🤝 Connect With Me
- 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-kamal-909649178/)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/YOUR_FACEBOOK_USERNAME)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/YOUR_X_USERNAME)
  
 ## 🤝 Connect With Me
  
